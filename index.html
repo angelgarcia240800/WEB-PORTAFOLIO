@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angel Garcia | Desarrollador Full-Stack Junior &amp; Infraestructura</title>
+  <meta
+    name="description"
+    content="Portafolio de Angel Garcia: Desarrollador Full-Stack Junior & Infraestructura. Diseño y desarrollo de aplicaciones web, móviles y de escritorio."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Patron arquitectonico sutil superior -->
+  <div class="top-grid-bg" aria-hidden="true"></div>
+
+  <!-- Barra de navegacion -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Angel Garcia - Inicio">
+        <svg class="brand-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <polyline points="16 18 22 12 16 6"></polyline>
+          <polyline points="8 6 2 12 8 18"></polyline>
+        </svg>
+        <span>Angel <span class="brand-accent">Garcia</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegacion principal">
+        <a href="#sobre-mi" data-i18n="nav.about">Sobre mí</a>
+        <a href="#stack" data-i18n="nav.stack">Tecnologías</a>
+        <a href="#proyectos" data-i18n="nav.projects">Proyectos</a>
+        <a href="#contacto" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Selector de idioma ES / EN con SVG -->
+        <button
+          class="lang-btn"
+          id="langToggle"
+          type="button"
+          aria-label="Cambiar idioma entre Español e Inglés"
+          title="ES / EN"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-switch-text">
+            <span class="lang-code is-active" data-lang-pill="es">ES</span>
+            <span class="lang-divider">/</span>
+            <span class="lang-code" data-lang-pill="en">EN</span>
+          </span>
+        </button>
+
+        <!-- Selector de tema Claro / Oscuro con SVG -->
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Cambiar tema claro u oscuro"
+          title="Tema claro / oscuro"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Boton menu movil con SVG -->
+        <button
+          class="icon-btn menu-btn"
+          id="menuToggle"
+          type="button"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Limpio y Directo -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-card reveal">
+          <div class="hero-avatar-col">
+            <div class="hero-avatar-frame">
+              <!-- Guarda tu foto real en assets/foto.jpg -->
+              <img
+                src="assets/foto.jpg"
+                alt="Angel Garcia"
+                class="hero-avatar-img"
+                onerror="this.onerror=null; this.src='assets/avatar-placeholder.svg';"
+              />
+            </div>
+          </div>
+
+          <div class="hero-info-col">
+            <div class="hero-meta-bar">
+              <span class="hero-status">
+                <svg class="status-svg" viewBox="0 0 10 10" aria-hidden="true">
+                  <circle cx="5" cy="5" r="4" fill="currentColor"></circle>
+                </svg>
+                <span data-i18n="hero.badge">Disponible para proyectos</span>
+              </span>
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span class="hero-location">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Venezuela</span>
+              </span>
+            </div>
+
+            <h1 class="hero-name">Angel Garcia</h1>
+            <p class="hero-role" data-i18n="hero.role">
+              Desarrollador Full-Stack Junior &amp; Infraestructura
+            </p>
+
+            <p class="hero-bio" data-i18n="hero.desc">
+              Enfocado en el diseño y desarrollo de aplicaciones web, móviles y de escritorio orientadas a resolver necesidades reales con interfaces limpias y sistemas estables en producción.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#proyectos" class="btn btn-primary">
+                <span data-i18n="hero.ctaProjects">Explorar proyectos</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="#contacto" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span data-i18n="hero.ctaContact">Contacto</span>
+              </a>
+              <a
+                href="https://github.com/angelgarcia240800"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mi -->
+    <section class="section" id="sobre-mi">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="about.kicker">Perfil profesional</span>
+          <h2 class="section-title" data-i18n="about.title">Sobre mí</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-main reveal">
+            <p data-i18n-html="about.p1">
+              Soy <strong>Angel Garcia</strong>, desarrollador enfocado en construir y poner en marcha productos reales de
+              principio a fin: desde la arquitectura de datos y el backend hasta la interfaz que utiliza el usuario final.
+              Me dedico a crear <strong>ecosistemas conectados</strong> donde aplicaciones móviles, programas de
+              escritorio y portales web trabajan en conjunto.
+            </p>
+            <p data-i18n-html="about.p2">
+              En el desarrollo combino <strong>HTML5, CSS3, JavaScript, TypeScript y Vue.js</strong> con servicios
+              escritos en <strong>Rust</strong>, almacenamiento transaccional en <strong>PostgreSQL</strong>, gestión
+              de caché y sesiones rápidas con <strong>Redis</strong>, y monitoreo de errores en producción mediante
+              <strong>Sentry</strong>.
+            </p>
+            <p data-i18n-html="about.p3">
+              Complemento el desarrollo de software con administración de <strong>servidores VPS</strong> y conocimientos
+              en <strong>Cisco CCNA (Módulos 1 y 2)</strong>, además de trabajar actualmente en la
+              <strong>migración del sistema ERP SIGESP</strong> hacia una arquitectura moderna.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="card highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8M12 17v4"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.h1Title">Aplicaciones Web y de Escritorio</h3>
+                <p data-i18n="about.h1Desc">Diseño e integración sincronizada de billeteras móviles, software de escritorio administrativo y portales web.</p>
+              </div>
+            </div>
+
+            <div class="card highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                  <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                  <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.h2Title">Datos, Caché &amp; Monitoreo</h3>
+                <p data-i18n="about.h2Desc">Arquitecturas respaldadas por PostgreSQL, baja latencia con Redis y observabilidad continua con Sentry.</p>
+              </div>
+            </div>
+
+            <div class="card highlight-item">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="8" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.h3Title">VPS &amp; Redes CCNA</h3>
+                <p data-i18n="about.h3Desc">Despliegue autónomo en Linux VPS, dominios, SSL y fundamentos de routing y switching (CCNA 1 y 2).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stack Tecnologico (4 Bloques 2x2) -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="stack.kicker">Habilidades técnicas</span>
+          <h2 class="section-title" data-i18n="stack.title">Tecnologías y Herramientas</h2>
+          <p class="section-subtitle" data-i18n="stack.subtitle">
+            Herramientas organizadas por área: interfaces web, backend y bases de datos, observabilidad en producción e infraestructura de red.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <!-- 1. Frontend -->
+          <article class="card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-title-row">
+                <span class="stack-icon-box box-cyan">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
+                    <line x1="12" y1="22" x2="12" y2="15.5"></line>
+                    <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
+                  </svg>
+                </span>
+                <span class="stack-badge badge-cyan">Frontend</span>
+              </div>
+              <h3 data-i18n="stack.feTitle">Interfaces &amp; Web</h3>
+            </div>
+            <ul class="tech-list">
+              <li>
+                <svg class="tech-svg svg-vue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M3 4h4l5 9 5-9h4L12 20 3 4z"></path>
+                </svg>
+                <strong>Vue.js</strong>
+                <small data-i18n="stack.vueRole">Framework reactivo</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-ts" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M8 10h5M10.5 10v7M17 11.5c-.8-.6-2.5-.6-2.5.8 0 1.6 2.8 1.2 2.8 3 0 1.3-1.8 1.5-2.8.8"></path>
+                </svg>
+                <strong>TypeScript</strong>
+                <small data-i18n="stack.tsRole">Superset tipado</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-js" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M10 10v5.5a1.5 1.5 0 0 1-3 0M17 11.5c-.8-.6-2.5-.6-2.5.8 0 1.6 2.8 1.2 2.8 3 0 1.3-1.8 1.5-2.8.8"></path>
+                </svg>
+                <strong>JavaScript (ES6+)</strong>
+                <small data-i18n="stack.jsRole">Lógica cliente</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-html" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 3h16l-1.5 15L12 21l-6.5-3L4 3z"></path>
+                  <path d="M8 8h8l-.5 4.5-3.5 1-3.5-1"></path>
+                </svg>
+                <strong>HTML5 &amp; CSS3</strong>
+                <small data-i18n="stack.htmlRole">Maquetación &amp; UI Responsive</small>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 2. Backend & Bases de Datos -->
+          <article class="card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-title-row">
+                <span class="stack-icon-box box-rust">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                    <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                    <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"></path>
+                  </svg>
+                </span>
+                <span class="stack-badge badge-rust" data-i18n="stack.beBadge">Backend &amp; Datos</span>
+              </div>
+              <h3 data-i18n="stack.beTitle">Sistemas, SQL &amp; Caché</h3>
+            </div>
+            <ul class="tech-list">
+              <li>
+                <svg class="tech-svg svg-rust" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8"></circle>
+                  <path d="M9.5 15V9h3.2a2 2 0 0 1 0 4H9.5M12.7 13l2.3 2"></path>
+                </svg>
+                <strong>Rust</strong>
+                <small data-i18n="stack.rustRole">Backend de alto rendimiento</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-pg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                  <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                  <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"></path>
+                </svg>
+                <strong>PostgreSQL</strong>
+                <small data-i18n="stack.pgRole">Base de datos relacional</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-redis" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon points="12 3 21 8 12 13 3 8 12 3"></polygon>
+                  <polyline points="3 12 12 17 21 12"></polyline>
+                  <polyline points="3 16 12 21 21 16"></polyline>
+                </svg>
+                <strong>Redis</strong>
+                <small data-i18n="stack.redisRole">Caché en memoria &amp; sesiones</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-api" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17 3v4M7 17v4M3 7h4M17 17h4M7 7l10 10"></path>
+                  <circle cx="7" cy="7" r="2"></circle>
+                  <circle cx="17" cy="17" r="2"></circle>
+                </svg>
+                <strong data-i18n="stack.syncName">APIs REST &amp; Sync</strong>
+                <small data-i18n="stack.syncRole">Web, Móvil y Escritorio</small>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 3. Observabilidad & Ingenieria -->
+          <article class="card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-title-row">
+                <span class="stack-icon-box box-purple">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                  </svg>
+                </span>
+                <span class="stack-badge badge-purple" data-i18n="stack.obsBadge">Monitoreo &amp; Calidad</span>
+              </div>
+              <h3 data-i18n="stack.obsTitle">Observabilidad &amp; Arquitectura</h3>
+            </div>
+            <ul class="tech-list">
+              <li>
+                <svg class="tech-svg svg-sentry" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                  <path d="M12 9v4M12 17h.01"></path>
+                </svg>
+                <strong>Sentry</strong>
+                <small data-i18n="stack.sentryRole">Monitoreo de errores &amp; trazas</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-mig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="17 1 21 5 17 9"></polyline>
+                  <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                  <polyline points="7 23 3 19 7 15"></polyline>
+                  <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                </svg>
+                <strong data-i18n="stack.migName">Migración Legacy</strong>
+                <small data-i18n="stack.migRole">Reingeniería de sistemas ERP</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-git" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="18" cy="18" r="3"></circle>
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                  <line x1="6" y1="9" x2="6" y2="21"></line>
+                </svg>
+                <strong>Git &amp; GitHub</strong>
+                <small data-i18n="stack.gitRole">Control de versiones &amp; CI/CD</small>
+              </li>
+            </ul>
+          </article>
+
+          <!-- 4. Infraestructura y Redes -->
+          <article class="card stack-card reveal">
+            <div class="stack-card-head">
+              <div class="stack-title-row">
+                <span class="stack-icon-box box-indigo">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="2" y="3" width="20" height="6" rx="1.5"></rect>
+                    <rect x="2" y="15" width="20" height="6" rx="1.5"></rect>
+                    <path d="M6 6h.01M6 18h.01M12 9v6"></path>
+                  </svg>
+                </span>
+                <span class="stack-badge badge-indigo" data-i18n="stack.infBadge">Infraestructura</span>
+              </div>
+              <h3 data-i18n="stack.infTitle">VPS &amp; Redes</h3>
+            </div>
+            <ul class="tech-list">
+              <li>
+                <svg class="tech-svg svg-vps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <polyline points="7 9 10 12 7 15"></polyline>
+                  <line x1="13" y1="15" x2="17" y2="15"></line>
+                </svg>
+                <strong data-i18n="stack.vpsName">Servidores VPS</strong>
+                <small data-i18n="stack.vpsRole">Linux &amp; administración</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-ccna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <circle cx="18" cy="6" r="3"></circle>
+                  <circle cx="12" cy="18" r="3"></circle>
+                  <line x1="8.6" y1="7.5" x2="15.4" y2="7.5"></line>
+                  <line x1="7.3" y1="8.7" x2="10.7" y2="15.3"></line>
+                  <line x1="16.7" y1="8.7" x2="13.3" y2="15.3"></line>
+                </svg>
+                <strong data-i18n="stack.ccna1Name">CCNA Módulo 1</strong>
+                <small data-i18n="stack.ccna1Role">Intro a Redes (ITN)</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-ccna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="8" width="18" height="8" rx="2"></rect>
+                  <path d="M7 12h2M11 12h2M15 12h2"></path>
+                </svg>
+                <strong data-i18n="stack.ccna2Name">CCNA Módulo 2</strong>
+                <small data-i18n="stack.ccna2Role">Switching &amp; Routing</small>
+              </li>
+              <li>
+                <svg class="tech-svg svg-dns" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                <strong data-i18n="stack.dnsName">Dominios &amp; SSL</strong>
+                <small data-i18n="stack.dnsRole">DNS, HTTPS &amp; Proxy</small>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aplicaciones y Paginas Web (Con Iconos + Capturas de Interfaz + Descripcion breve) -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="proj.kicker">Proyectos &amp; Software</span>
+          <h2 class="section-title" data-i18n="proj.title">Aplicaciones y Sitios Web</h2>
+          <p class="section-subtitle" data-i18n="proj.subtitle">
+            Cada proyecto muestra su ícono, vista de interfaz ampliable con un clic y una breve descripción de su propósito.
+          </p>
+        </div>
+
+        <!-- Ecosistema Junreca: 3 Apps + Web -->
+        <div class="card ecosystem-wrapper reveal">
+          <div class="ecosystem-header">
+            <div>
+              <div class="project-badges">
+                <span class="status-tag status-live">
+                  <svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"></circle></svg>
+                  <span data-i18n="proj.live">En producción</span>
+                </span>
+                <span class="tag-mono" data-i18n="proj.junrecaTag">Ecosistema Sincronizado: 3 Apps + Web</span>
+              </div>
+              <h3 class="ecosystem-main-title" data-i18n="proj.junrecaTitle">Ecosistema Junreca</h3>
+              <p class="project-summary" data-i18n="proj.junrecaDesc">
+                Plataforma integral compuesta por tres aplicaciones conectadas trabajando en conjunto (billetera de usuario, billetera móvil de operador y sistema de escritorio para administración) más su portal web oficial.
+              </p>
+            </div>
+
+            <a
+              href="https://junreca.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-sm"
+            >
+              <span>junreca.com</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="apps-showcase-grid">
+            <!-- 1. App Billetera -->
+            <article class="app-showcase-card">
+              <div class="app-card-header">
+                <div class="app-icon-frame">
+                  <img
+                    src="assets/icons/junreca-billetera.png"
+                    alt="Icono App Billetera Junreca"
+                    class="app-icon-img"
+                    onerror="this.onerror=null; this.src='assets/icons/junreca-billetera.svg';"
+                  />
+                </div>
+                <div class="app-meta">
+                  <span class="app-platform-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="6" y="2" width="12" height="20" rx="2"></rect>
+                      <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                    </svg>
+                    <span data-i18n="app.billeteraPlatform">App Móvil Cliente</span>
+                  </span>
+                  <h4 data-i18n="app.billeteraTitle">App Billetera</h4>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="ui-preview-btn"
+                data-lightbox="true"
+                data-title-key="app.billeteraTitle"
+                data-desc-key="app.billeteraDesc"
+                aria-label="Ampliar interfaz de App Billetera"
+              >
+                <img
+                  src="assets/screenshots/junreca-billetera-ui.png"
+                  alt="Interfaz de App Billetera Junreca"
+                  class="ui-preview-img"
+                  onerror="this.onerror=null; this.src='assets/screenshots/junreca-billetera-ui.svg';"
+                />
+                <span class="ui-zoom-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                  <span data-i18n="proj.viewUi">Ver interfaz</span>
+                </span>
+              </button>
+
+              <p class="app-brief" data-i18n="app.billeteraDesc">
+                Billetera digital para usuarios finales que permite consultar saldo disponible, enviar y recibir pagos y revisar movimientos al instante.
+              </p>
+            </article>
+
+            <!-- 2. App Billetera OP Movil -->
+            <article class="app-showcase-card">
+              <div class="app-card-header">
+                <div class="app-icon-frame">
+                  <img
+                    src="assets/icons/junreca-op-movil.png"
+                    alt="Icono App Billetera OP Movil"
+                    class="app-icon-img"
+                    onerror="this.onerror=null; this.src='assets/icons/junreca-op-movil.svg';"
+                  />
+                </div>
+                <div class="app-meta">
+                  <span class="app-platform-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="6" y="2" width="12" height="20" rx="2"></rect>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span data-i18n="app.opPlatform">App Móvil Operativa</span>
+                  </span>
+                  <h4 data-i18n="app.opTitle">App Billetera OP Móvil</h4>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="ui-preview-btn"
+                data-lightbox="true"
+                data-title-key="app.opTitle"
+                data-desc-key="app.opDesc"
+                aria-label="Ampliar interfaz de App Billetera OP Movil"
+              >
+                <img
+                  src="assets/screenshots/junreca-op-movil-ui.png"
+                  alt="Interfaz de App Billetera OP Movil"
+                  class="ui-preview-img"
+                  onerror="this.onerror=null; this.src='assets/screenshots/junreca-op-movil-ui.svg';"
+                />
+                <span class="ui-zoom-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                  <span data-i18n="proj.viewUi">Ver interfaz</span>
+                </span>
+              </button>
+
+              <p class="app-brief" data-i18n="app.opDesc">
+                Aplicación móvil para operadores autorizados que permite validar operaciones en campo, procesar recargas o retiros y sincronizar transacciones con administración.
+              </p>
+            </article>
+
+            <!-- 3. App Escritorio Administrador -->
+            <article class="app-showcase-card">
+              <div class="app-card-header">
+                <div class="app-icon-frame">
+                  <img
+                    src="assets/icons/junreca-admin.png"
+                    alt="Icono App Escritorio Administrador"
+                    class="app-icon-img"
+                    onerror="this.onerror=null; this.src='assets/icons/junreca-admin.svg';"
+                  />
+                </div>
+                <div class="app-meta">
+                  <span class="app-platform-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                      <path d="M8 21h8M12 17v4"></path>
+                    </svg>
+                    <span data-i18n="app.adminPlatform">App de Escritorio</span>
+                  </span>
+                  <h4 data-i18n="app.adminTitle">App Escritorio Administrador</h4>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="ui-preview-btn"
+                data-lightbox="true"
+                data-title-key="app.adminTitle"
+                data-desc-key="app.adminDesc"
+                aria-label="Ampliar interfaz de App Escritorio Administrador"
+              >
+                <img
+                  src="assets/screenshots/junreca-admin-ui.png"
+                  alt="Interfaz de App Escritorio Administrador"
+                  class="ui-preview-img"
+                  onerror="this.onerror=null; this.src='assets/screenshots/junreca-admin-ui.svg';"
+                />
+                <span class="ui-zoom-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                  <span data-i18n="proj.viewUi">Ver interfaz</span>
+                </span>
+              </button>
+
+              <p class="app-brief" data-i18n="app.adminDesc">
+                Centro de control administrativo para PC donde se supervisan usuarios y operadores, se concilian cuentas, se auditan registros y se gestiona todo el ecosistema.
+              </p>
+            </article>
+
+            <!-- 4. Pagina Web junreca.com -->
+            <article class="app-showcase-card">
+              <div class="app-card-header">
+                <div class="app-icon-frame icon-light-pad">
+                  <img
+                    src="assets/icons/junreca-web.png"
+                    alt="Icono Portal Web Junreca"
+                    class="app-icon-img"
+                    onerror="this.onerror=null; this.src='assets/icons/junreca-web.svg';"
+                  />
+                </div>
+                <div class="app-meta">
+                  <span class="app-platform-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <span>junreca.com</span>
+                  </span>
+                  <h4 data-i18n="app.webTitle">Página Web Junreca</h4>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                class="ui-preview-btn"
+                data-lightbox="true"
+                data-title-key="app.webTitle"
+                data-desc-key="app.webDesc"
+                aria-label="Ampliar interfaz de Pagina Web Junreca"
+              >
+                <img
+                  src="assets/screenshots/junreca-web-ui.png"
+                  alt="Interfaz de Pagina Web junreca.com"
+                  class="ui-preview-img"
+                  onerror="this.onerror=null; this.src='assets/screenshots/junreca-web-ui.svg';"
+                />
+                <span class="ui-zoom-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                  <span data-i18n="proj.viewUi">Ver interfaz</span>
+                </span>
+              </button>
+
+              <p class="app-brief" data-i18n="app.webDesc">
+                Portal web oficial de Junreca desplegado en VPS, punto de presentación institucional, acceso a servicios e integración directa con las aplicaciones de la suite.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Otras 3 Aplicaciones / Paginas Web -->
+        <div class="standalone-apps-grid">
+          <!-- 5. Monitor Dolar Venezolano -->
+          <article class="card standalone-app-card reveal">
+            <div class="app-card-header">
+              <div class="app-icon-frame">
+                <img
+                  src="assets/icons/monitor-dolar.png"
+                  alt="Icono Monitor Dolar Venezolano"
+                  class="app-icon-img"
+                  onerror="this.onerror=null; this.src='assets/icons/monitor-dolar.svg';"
+                />
+              </div>
+              <div class="app-meta">
+                <div class="project-badges compact-badges">
+                  <span class="status-tag status-live">
+                    <svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"></circle></svg>
+                    <span data-i18n="proj.live">En producción</span>
+                  </span>
+                  <span class="tag-mono">Web App</span>
+                </div>
+                <h3 class="standalone-title" data-i18n="app.dolarTitle">Monitor Dólar Venezolano</h3>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="ui-preview-btn"
+              data-lightbox="true"
+              data-title-key="app.dolarTitle"
+              data-desc-key="app.dolarDesc"
+              aria-label="Ampliar interfaz de Monitor Dolar Venezolano"
+            >
+              <img
+                src="assets/screenshots/monitor-dolar-ui.png"
+                alt="Interfaz de Monitor Dolar Venezolano app.rvproyecto.xyz"
+                class="ui-preview-img"
+                onerror="this.onerror=null; this.src='assets/screenshots/monitor-dolar-ui.svg';"
+              />
+              <span class="ui-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span data-i18n="proj.viewUi">Ver interfaz</span>
+              </span>
+            </button>
+
+            <p class="app-brief" data-i18n="app.dolarDesc">
+              Aplicación web para monitorear en tiempo real las tasas referenciales del dólar en Venezuela, con cálculo rápido e interfaz ligera para móvil y escritorio.
+            </p>
+
+            <div class="project-footer">
+              <div class="tech-pills">
+                <span>HTML / CSS</span>
+                <span>JS / TS</span>
+                <span>VPS</span>
+              </div>
+              <a
+                href="https://app.rvproyecto.xyz"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>app.rvproyecto.xyz</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Batidos Flavors (batidosflavors.shop) -->
+          <article class="card standalone-app-card reveal">
+            <div class="app-card-header">
+              <div class="app-icon-frame icon-light-pad">
+                <img
+                  src="assets/icons/batidos-flavors.png"
+                  alt="Icono Batidos Flavors"
+                  class="app-icon-img"
+                  onerror="this.onerror=null; this.src='assets/icons/batidos-flavors.svg';"
+                />
+              </div>
+              <div class="app-meta">
+                <div class="project-badges compact-badges">
+                  <span class="status-tag status-live">
+                    <svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"></circle></svg>
+                    <span data-i18n="proj.live">En producción</span>
+                  </span>
+                  <span class="tag-mono" data-i18n="app.flavorsTag">Sitio Comercial</span>
+                </div>
+                <h3 class="standalone-title">Batidos Flavors</h3>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="ui-preview-btn"
+              data-lightbox="true"
+              data-title-key="app.flavorsTitle"
+              data-desc-key="app.flavorsDesc"
+              aria-label="Ampliar interfaz de Batidos Flavors"
+            >
+              <img
+                src="assets/screenshots/batidos-flavors-ui.png"
+                alt="Interfaz de Batidos Flavors batidosflavors.shop"
+                class="ui-preview-img"
+                onerror="this.onerror=null; this.src='assets/screenshots/batidos-flavors-ui.svg';"
+              />
+              <span class="ui-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span data-i18n="proj.viewUi">Ver interfaz</span>
+              </span>
+            </button>
+
+            <p class="app-brief" data-i18n="app.flavorsDesc">
+              Sitio web comercial para marca de batidos artesanales y repostería, con menú digital por categorías, galería interactiva, pedidos directos y despliegue continuo.
+            </p>
+
+            <div class="project-footer">
+              <div class="tech-pills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>CI/CD</span>
+              </div>
+              <a
+                href="https://batidosflavors.shop"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>batidosflavors.shop</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. Migracion SIGESP -->
+          <article class="card standalone-app-card reveal">
+            <div class="app-card-header">
+              <div class="app-icon-frame">
+                <img
+                  src="assets/icons/sigesp-modern.png"
+                  alt="Icono Migracion SIGESP"
+                  class="app-icon-img"
+                  onerror="this.onerror=null; this.src='assets/icons/sigesp-modern.svg';"
+                />
+              </div>
+              <div class="app-meta">
+                <div class="project-badges compact-badges">
+                  <span class="status-tag status-wip">
+                    <svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"></circle></svg>
+                    <span data-i18n="proj.wip">En progreso</span>
+                  </span>
+                  <span class="tag-mono">ERP</span>
+                </div>
+                <h3 class="standalone-title" data-i18n="app.sigespTitle">Migración de SIGESP</h3>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="ui-preview-btn"
+              data-lightbox="true"
+              data-title-key="app.sigespTitle"
+              data-desc-key="app.sigespDesc"
+              aria-label="Ampliar interfaz de Migracion SIGESP"
+            >
+              <img
+                src="assets/screenshots/sigesp-modern-ui.png"
+                alt="Interfaz de Migracion SIGESP"
+                class="ui-preview-img"
+                onerror="this.onerror=null; this.src='assets/screenshots/sigesp-modern-ui.svg';"
+              />
+              <span class="ui-zoom-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span data-i18n="proj.viewUi">Ver interfaz</span>
+              </span>
+            </button>
+
+            <p class="app-brief" data-i18n="app.sigespDesc">
+              Modernización del sistema ERP administrativo SIGESP hacia Rust, Vue.js, PostgreSQL y Redis, conservando su operación 1:1 con mayor rendimiento y seguridad.
+            </p>
+
+            <div class="project-footer">
+              <div class="tech-pills">
+                <span>Rust</span>
+                <span>Vue.js</span>
+                <span>PostgreSQL</span>
+                <span>Redis</span>
+              </div>
+              <span class="project-status-note">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+                <span data-i18n="proj.activeDev">Desarrollo activo</span>
+              </span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="card contact-card reveal">
+          <div class="contact-content">
+            <span class="section-kicker" data-i18n="contact.kicker">Contacto directo</span>
+            <h2 class="section-title" data-i18n="contact.title">¿Hablamos sobre tu próximo proyecto?</h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">
+              Disponible para diseño y desarrollo de aplicaciones web, móviles y de escritorio, backends o despliegues en servidores VPS.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="contact-primary-row">
+              <button class="btn btn-primary" id="copyEmailBtn" type="button" data-email="contacto@rvsoftware.xyz">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copyEmailLabel">contacto@rvsoftware.xyz</span>
+              </button>
+
+              <a href="tel:+584125506874" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <span>+58 412-5506874</span>
+              </a>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/angelgarcia240800"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+                <span>github.com/angelgarcia240800</span>
+              </a>
+
+              <a href="https://wa.me/584125506874" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        &copy; <span id="year"></span> Angel Garcia &mdash;
+        <span data-i18n="footer.role">Desarrollador Full-Stack Junior &amp; Infraestructura.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal Lightbox para ampliar las capturas de interfaz -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-title-group">
+          <img id="lightboxIcon" src="" alt="" class="lightbox-app-icon" />
+          <div>
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDesc"></p>
+          </div>
+        </div>
+        <button type="button" class="icon-btn lightbox-close" id="lightboxClose" aria-label="Cerrar vista ampliada">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" class="lightbox-full-img" />
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

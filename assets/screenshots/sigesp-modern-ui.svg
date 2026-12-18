@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#120d0a"/>
+  <!-- ERP Window -->
+  <rect x="56" y="40" width="688" height="400" rx="14" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+  <!-- Classic Top Bar + Toolbar -->
+  <rect x="56" y="40" width="688" height="34" rx="14" fill="#1e293b"/>
+  <rect x="80" y="51" width="210" height="11" rx="5.5" fill="#fdba74"/>
+  <!-- Action Toolbar (Nuevo, Grabar, Buscar, Eliminar, Imprimir, Cerrar) -->
+  <rect x="56" y="74" width="688" height="40" fill="#162033"/>
+  <rect x="76" y="84" width="28" height="20" rx="4" fill="#ea580c" fill-opacity="0.28" stroke="#fb923c"/>
+  <rect x="112" y="84" width="28" height="20" rx="4" fill="#1e293b" stroke="#475569"/>
+  <rect x="148" y="84" width="28" height="20" rx="4" fill="#1e293b" stroke="#475569"/>
+  <rect x="184" y="84" width="28" height="20" rx="4" fill="#1e293b" stroke="#475569"/>
+  <rect x="220" y="84" width="28" height="20" rx="4" fill="#1e293b" stroke="#475569"/>
+  <rect x="256" y="84" width="28" height="20" rx="4" fill="#1e293b" stroke="#475569"/>
+  <!-- Form Inputs Section -->
+  <rect x="80" y="132" width="640" height="106" rx="8" fill="#131c2e" stroke="#334155"/>
+  <rect x="100" y="150" width="90" height="9" rx="4.5" fill="#94a3b8"/>
+  <rect x="204" y="146" width="180" height="18" rx="4" fill="#0f172a" stroke="#475569"/>
+  <rect x="414" y="150" width="76" height="9" rx="4.5" fill="#94a3b8"/>
+  <rect x="502" y="146" width="194" height="18" rx="4" fill="#0f172a" stroke="#475569"/>
+
+  <rect x="100" y="182" width="90" height="9" rx="4.5" fill="#94a3b8"/>
+  <rect x="204" y="178" width="492" height="18" rx="4" fill="#0f172a" stroke="#475569"/>
+
+  <rect x="100" y="212" width="90" height="9" rx="4.5" fill="#94a3b8"/>
+  <rect x="204" y="208" width="140" height="18" rx="4" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.6"/>
+  <!-- Ledger Grid -->
+  <rect x="80" y="254" width="640" height="162" rx="8" fill="#131c2e" stroke="#334155"/>
+  <rect x="80" y="254" width="640" height="30" rx="8" fill="#1e293b"/>
+  <line x1="96" y1="316" x2="704" y2="316" stroke="#1e293b" stroke-width="2"/>
+  <line x1="96" y1="348" x2="704" y2="348" stroke="#1e293b" stroke-width="2"/>
+  <line x1="96" y1="380" x2="704" y2="380" stroke="#1e293b" stroke-width="2"/>
+  <rect x="102" y="296" width="96" height="8" rx="4" fill="#fdba74"/>
+  <rect x="230" y="296" width="240" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="596" y="296" width="96" height="8" rx="4" fill="#34d399"/>
+  <rect x="102" y="328" width="96" height="8" rx="4" fill="#fdba74"/>
+  <rect x="230" y="328" width="210" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="596" y="328" width="96" height="8" rx="4" fill="#34d399"/>
+  <rect x="102" y="360" width="96" height="8" rx="4" fill="#fdba74"/>
+  <rect x="230" y="360" width="260" height="8" rx="4" fill="#e2e8f0"/>
+  <rect x="596" y="360" width="96" height="8" rx="4" fill="#38bdf8"/>
+  <text x="776" y="464" text-anchor="end" fill="#64748b" font-family="monospace" font-size="12">sigesp-modern-ui.png</text>
+</svg>

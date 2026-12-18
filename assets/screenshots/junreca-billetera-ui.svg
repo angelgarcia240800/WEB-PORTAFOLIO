@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1528"/>
+      <stop offset="100%" stop-color="#070d19"/>
+    </linearGradient>
+    <linearGradient id="card" x1="290" y1="90" x2="510" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <circle cx="190" cy="110" r="140" fill="#0ea5e9" fill-opacity="0.08"/>
+  <circle cx="630" cy="390" r="160" fill="#3b82f6" fill-opacity="0.08"/>
+  <!-- Phone frame -->
+  <rect x="275" y="32" width="250" height="416" rx="30" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+  <rect x="368" y="46" width="64" height="8" rx="4" fill="#1e293b"/>
+  <!-- Balance card -->
+  <rect x="295" y="74" width="210" height="106" rx="16" fill="url(#card)"/>
+  <rect x="311" y="92" width="76" height="8" rx="4" fill="#bae6fd" fill-opacity="0.8"/>
+  <rect x="311" y="112" width="128" height="20" rx="6" fill="#ffffff"/>
+  <rect x="311" y="148" width="90" height="14" rx="7" fill="#0f172a" fill-opacity="0.35"/>
+  <!-- Action buttons -->
+  <rect x="295" y="194" width="64" height="52" rx="12" fill="#1e293b"/>
+  <rect x="368" y="194" width="64" height="52" rx="12" fill="#1e293b"/>
+  <rect x="441" y="194" width="64" height="52" rx="12" fill="#1e293b"/>
+  <circle cx="327" cy="215" r="9" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="400" cy="215" r="9" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="473" cy="215" r="9" stroke="#38bdf8" stroke-width="2.5"/>
+  <rect x="310" y="232" width="34" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="383" y="232" width="34" height="5" rx="2.5" fill="#94a3b8"/>
+  <rect x="456" y="232" width="34" height="5" rx="2.5" fill="#94a3b8"/>
+  <!-- Transactions list -->
+  <rect x="295" y="264" width="210" height="44" rx="11" fill="#162033"/>
+  <circle cx="316" cy="286" r="11" fill="#0284c7" fill-opacity="0.25"/>
+  <rect x="336" y="278" width="88" height="7" rx="3.5" fill="#e2e8f0"/>
+  <rect x="336" y="291" width="54" height="6" rx="3" fill="#64748b"/>
+  <rect x="456" y="281" width="36" height="9" rx="4.5" fill="#34d399"/>
+
+  <rect x="295" y="318" width="210" height="44" rx="11" fill="#162033"/>
+  <circle cx="316" cy="340" r="11" fill="#38bdf8" fill-opacity="0.2"/>
+  <rect x="336" y="332" width="96" height="7" rx="3.5" fill="#e2e8f0"/>
+  <rect x="336" y="345" width="60" height="6" rx="3" fill="#64748b"/>
+  <rect x="456" y="335" width="36" height="9" rx="4.5" fill="#94a3b8"/>
+
+  <rect x="295" y="372" width="210" height="44" rx="11" fill="#162033"/>
+  <circle cx="316" cy="394" r="11" fill="#0284c7" fill-opacity="0.25"/>
+  <rect x="336" y="386" width="78" height="7" rx="3.5" fill="#e2e8f0"/>
+  <rect x="336" y="399" width="48" height="6" rx="3" fill="#64748b"/>
+  <rect x="456" y="389" width="36" height="9" rx="4.5" fill="#34d399"/>
+  <text x="776" y="462" text-anchor="end" fill="#64748b" font-family="monospace" font-size="12">junreca-billetera-ui.png</text>
+</svg>
