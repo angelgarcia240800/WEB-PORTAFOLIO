@@ -82,7 +82,7 @@
       "proj.junrecaTitle": "Ecosistema Junreca",
       "proj.junrecaDesc":
         "Suite conectada donde la billetera de usuario, la app móvil de operador, la consola de escritorio y el portal web operan sincronizados bajo flujo Git y CI/CD.",
-      "proj.otherKicker": "Aplicaciones Web & ERP",
+      "proj.otherKicker": "Móvil, Web & ERP",
       "proj.otherTitle": "Otros Proyectos y Sistemas",
 
       "device.mobile": "Teléfono",
@@ -104,9 +104,10 @@
       "app.webDesc":
         "Portal oficial de Junreca enfocado en gestión de residuos aprovechables y economía circular, conectado con la billetera y servicios institucionales.",
 
+      "app.dolarPlatform": "Aplicación Móvil",
       "app.dolarTitle": "Monitor Dólar Venezolano",
       "app.dolarDesc":
-        "Aplicación web para consultar tasas oficiales (BCV), USDT y otras monedas en tiempo real, con conversión rápida e interfaz oscura ligera.",
+        "Aplicación móvil para consultar tasas oficiales (BCV), USDT y otras monedas en tiempo real, con conversión rápida e interfaz oscura ligera.",
 
       "app.flavorsTitle": "Batidos Flavors (batidosflavors.shop)",
       "app.flavorsDesc":
@@ -211,7 +212,7 @@
       "proj.junrecaTitle": "Junreca Ecosystem",
       "proj.junrecaDesc":
         "Connected suite where the user wallet, operator mobile app, desktop management console, and web portal operate in sync under Git & CI/CD.",
-      "proj.otherKicker": "Web Apps & ERP",
+      "proj.otherKicker": "Mobile, Web & ERP",
       "proj.otherTitle": "Other Projects & Systems",
 
       "device.mobile": "Phone",
@@ -233,9 +234,10 @@
       "app.webDesc":
         "Official Junreca portal focused on recyclable waste management and circular economy, integrated with the wallet app and institutional services.",
 
+      "app.dolarPlatform": "Mobile Application",
       "app.dolarTitle": "Venezuelan Dollar Monitor",
       "app.dolarDesc":
-        "Web application to check official BCV, USDT, and multi-currency rates in real time, featuring fast conversion and a lightweight dark UI.",
+        "Mobile application to check official BCV, USDT, and multi-currency rates in real time, featuring fast conversion and a lightweight dark UI.",
 
       "app.flavorsTitle": "Batidos Flavors (batidosflavors.shop)",
       "app.flavorsDesc":

@@ -801,13 +801,13 @@
         <!-- Grupo 2: Otros Proyectos, Sitios Web y Sistemas -->
         <div class="project-group-bar group-spacer reveal">
           <div class="project-group-info">
-            <span class="section-kicker" data-i18n="proj.otherKicker">Aplicaciones Web &amp; ERP</span>
+            <span class="section-kicker" data-i18n="proj.otherKicker">Móvil, Web &amp; ERP</span>
             <h3 class="group-heading" data-i18n="proj.otherTitle">Otros Proyectos y Sistemas</h3>
           </div>
         </div>
 
         <div class="uniform-projects-grid">
-          <!-- 5. Monitor Dolar Venezolano (Movil + Mini Web en vivo) -->
+          <!-- 5. Monitor Dolar Venezolano (Aplicacion Movil) -->
           <article class="card project-card-uniform reveal">
             <div class="app-card-header">
               <div class="app-icon-frame">
@@ -819,9 +819,12 @@
                 />
               </div>
               <div class="app-meta">
-                <span class="app-platform-badge badge-live-text">
-                  <svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"></circle></svg>
-                  <span data-i18n="proj.live">En producción</span>
+                <span class="app-platform-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="6" y="2" width="12" height="20" rx="2"></rect>
+                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                  </svg>
+                  <span data-i18n="app.dolarPlatform">Aplicación Móvil</span>
                 </span>
                 <h4 data-i18n="app.dolarTitle">Monitor Dólar Venezolano</h4>
               </div>
@@ -831,18 +834,17 @@
               type="button"
               class="device-stage"
               data-lightbox="true"
-              data-device="web-mobile"
-              data-live-url="https://app.rvproyecto.xyz"
+              data-device="phone"
               data-title-key="app.dolarTitle"
               data-desc-key="app.dolarDesc"
-              aria-label="Abrir mini web de Monitor Dolar Venezolano"
+              aria-label="Ver interfaz de Monitor Dolar Venezolano"
             >
               <div class="mockup-phone">
                 <span class="phone-notch" aria-hidden="true"></span>
                 <div class="phone-screen">
                   <img
                     src="assets/screenshots/monitor-dolar-ui.jpg"
-                    alt="Interfaz de Monitor Dolar Venezolano app.rvproyecto.xyz"
+                    alt="Interfaz de Monitor Dolar Venezolano"
                     class="ui-preview-img"
                     onerror="this.onerror=null; this.src='assets/screenshots/monitor-dolar-ui.svg';"
                   />
@@ -850,21 +852,23 @@
               </div>
               <span class="ui-zoom-pill">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"></polygon>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
                 </svg>
-                <span data-i18n="proj.viewMiniWeb">Ver mini web</span>
+                <span data-i18n="proj.viewUi">Ver interfaz</span>
               </span>
             </button>
 
             <p class="app-brief" data-i18n="app.dolarDesc">
-              Aplicación web para consultar tasas oficiales (BCV), USDT y otras monedas en tiempo real, con conversión rápida e interfaz oscura ligera.
+              Aplicación móvil para consultar tasas oficiales (BCV), USDT y otras monedas en tiempo real, con conversión rápida e interfaz oscura ligera.
             </p>
 
             <div class="project-footer">
               <div class="tech-pills">
-                <span>Web App</span>
-                <span>VPS</span>
+                <span>Mobile</span>
+                <span>Git</span>
                 <span>CI/CD</span>
               </div>
               <a href="https://app.rvproyecto.xyz" target="_blank" rel="noopener noreferrer" class="project-link">
