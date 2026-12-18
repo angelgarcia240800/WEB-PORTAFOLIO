@@ -436,12 +436,15 @@
 
     const imgSrc = previewImg ? previewImg.currentSrc || previewImg.getAttribute("src") : "";
     const iconSrc = iconImg ? iconImg.currentSrc || iconImg.getAttribute("src") : "";
+    const iconFrame = iconImg ? iconImg.closest(".app-icon-frame") : null;
     const titleText = dict[titleKey] || "";
 
     lightboxImg.setAttribute("src", imgSrc || "");
     lightboxImg.setAttribute("alt", titleText);
     lightboxIcon.setAttribute("src", iconSrc || "");
     lightboxIcon.setAttribute("alt", titleText);
+    lightboxIcon.classList.toggle("logo-adaptive", Boolean(iconImg && iconImg.classList.contains("logo-adaptive")));
+    lightboxIcon.classList.toggle("logo-plate", Boolean(iconFrame && iconFrame.classList.contains("logo-plate")));
     lightboxTitle.textContent = titleText;
     lightboxDesc.textContent = dict[descKey] || "";
 

@@ -26,27 +26,17 @@ jobs:
       - name: Descargar codigo fuente
         uses: actions/checkout@v4
 
-      - name: Preparar paquete limpio de produccion
-        run: |
-          mkdir -p dist
-          cp index.html styles.css script.js dist/
-          cp -r assets dist/
-          touch dist/.nojekyll
-          if [ -f CNAME ]; then
-            cp CNAME dist/
-          fi
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
 
-          node -e '
-            const fs = require("fs");
-            const html = fs.readFileSync("dist/index.html", "utf8").replace(/<!--[\s\S]*?-->/g, "");
-            fs.writeFileSync("dist/index.html", html, "utf8");
+      - name: Instalar dependencias
+        run: npm ci
 
-            const css = fs.readFileSync("dist/styles.css", "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
-            fs.writeFileSync("dist/styles.css", css, "utf8");
-
-            const js = fs.readFileSync("dist/script.js", "utf8").replace(/^[ \t]*\/\/.*$/gm, "");
-            fs.writeFileSync("dist/script.js", js, "utf8");
-          '
+      - name: Construir paquete de produccion sin comentarios
+        run: npm run build
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5

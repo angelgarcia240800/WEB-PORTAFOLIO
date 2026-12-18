@@ -1,0 +1,12 @@
+{
+  "name": "web-portafolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portafolio profesional de Angel Garcia - sitio estatico desplegado en GitHub Pages",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
