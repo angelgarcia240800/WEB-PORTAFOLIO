@@ -1,0 +1,61 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Construir y desplegar en GitHub Pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar codigo fuente
+        uses: actions/checkout@v4
+
+      - name: Preparar paquete limpio de produccion
+        run: |
+          mkdir -p dist
+          cp index.html styles.css script.js dist/
+          cp -r assets dist/
+          touch dist/.nojekyll
+          if [ -f CNAME ]; then
+            cp CNAME dist/
+          fi
+
+          node -e '
+            const fs = require("fs");
+            const html = fs.readFileSync("dist/index.html", "utf8").replace(/<!--[\s\S]*?-->/g, "");
+            fs.writeFileSync("dist/index.html", html, "utf8");
+
+            const css = fs.readFileSync("dist/styles.css", "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
+            fs.writeFileSync("dist/styles.css", css, "utf8");
+
+            const js = fs.readFileSync("dist/script.js", "utf8").replace(/^[ \t]*\/\/.*$/gm, "");
+            fs.writeFileSync("dist/script.js", js, "utf8");
+          '
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Subir artefacto de produccion
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./dist"
+
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
