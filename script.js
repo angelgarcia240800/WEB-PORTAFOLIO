@@ -84,22 +84,22 @@
       "app.billeteraPlatform": "App Móvil Cliente",
       "app.billeteraTitle": "App Billetera",
       "app.billeteraDesc":
-        "Billetera digital para usuarios finales que permite consultar saldo disponible, enviar y recibir pagos y revisar movimientos al instante.",
+        "Billetera digital de reciclaje para usuarios finales que permite gestionar su cuenta, consultar saldo acumulado, canjes y movimientos.",
       "app.opPlatform": "App Móvil Operativa",
       "app.opTitle": "App Billetera OP Móvil",
       "app.opDesc":
-        "Aplicación móvil para operadores autorizados que permite validar operaciones en campo, procesar recargas o retiros y sincronizar transacciones con administración.",
+        "Módulo móvil de campo para operadores autorizados: recepción de materiales reciclables, registro de pesaje y validación operativa en tiempo real.",
       "app.adminPlatform": "App de Escritorio",
       "app.adminTitle": "App Escritorio Administrador",
       "app.adminDesc":
-        "Centro de control administrativo para PC donde se supervisan usuarios y operadores, se concilian cuentas, se auditan registros y se gestiona todo el ecosistema.",
+        "Consola administrativa central de escritorio para gestionar usuarios, inventarios, cargas, canjes y reportes de toda la plataforma.",
       "app.webTitle": "Página Web Junreca",
       "app.webDesc":
-        "Portal web oficial de Junreca desplegado en VPS, punto de presentación institucional, acceso a servicios e integración directa con las aplicaciones de la suite.",
+        "Portal oficial de Junreca enfocado en gestión de residuos aprovechables y economía circular, conectado con la billetera y servicios institucionales.",
 
       "app.dolarTitle": "Monitor Dólar Venezolano",
       "app.dolarDesc":
-        "Aplicación web para monitorear en tiempo real las tasas referenciales del dólar en Venezuela, con cálculo rápido e interfaz ligera para móvil y escritorio.",
+        "Aplicación web para consultar tasas oficiales (BCV), USDT y otras monedas en tiempo real, con conversión rápida e interfaz oscura ligera.",
 
       "app.flavorsTag": "Sitio Comercial",
       "app.flavorsTitle": "Batidos Flavors (batidosflavors.shop)",
@@ -203,22 +203,22 @@
       "app.billeteraPlatform": "Client Mobile App",
       "app.billeteraTitle": "Wallet App (Billetera)",
       "app.billeteraDesc":
-        "Digital wallet for end users to check available balances, send and receive payments, and review transactions instantly.",
+        "Digital recycling wallet for end users to manage their account, check accumulated balance, redemptions, and activity.",
       "app.opPlatform": "Operator Mobile App",
       "app.opTitle": "OP Mobile Wallet App",
       "app.opDesc":
-        "Dedicated mobile application for authorized field operators to validate operations, process top-ups or payouts, and sync transactions with administration.",
+        "Field mobile module for authorized operators: recyclable material reception, weight logging, and real-time operational validation.",
       "app.adminPlatform": "Desktop Software",
       "app.adminTitle": "Desktop Administrator App",
       "app.adminDesc":
-        "Centralized PC control center used to oversee users and operators, reconcile accounts, audit records, and manage the entire Junreca ecosystem.",
+        "Centralized desktop management console to administer users, inventory, loads, redemptions, and reports across the platform.",
       "app.webTitle": "Junreca Official Website",
       "app.webDesc":
-        "Official Junreca web portal hosted on a VPS, serving as the institutional storefront, service gateway, and direct bridge to the platform apps.",
+        "Official Junreca portal focused on recyclable waste management and circular economy, integrated with the wallet app and institutional services.",
 
       "app.dolarTitle": "Venezuelan Dollar Monitor",
       "app.dolarDesc":
-        "Web application to track real-time Venezuelan dollar reference exchange rates, featuring quick conversion tools and a lightweight mobile/desktop UI.",
+        "Web application to check official BCV, USDT, and multi-currency rates in real time, featuring fast conversion and a lightweight dark UI.",
 
       "app.flavorsTag": "Commercial Site",
       "app.flavorsTitle": "Batidos Flavors (batidosflavors.shop)",
