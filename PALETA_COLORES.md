@@ -32,16 +32,16 @@ Los valores están tomados directamente de las variables de `styles.css`, por lo
 
 | Uso | Variable | Hex / valor |
 | --- | --- | --- |
-| Fondo de página | `--bg` | `#f3f6fa` |
+| Fondo de página | `--bg` | `#e9f1f8` |
 | Fondo del logo | `--logo-bg` | `#ffffff` |
-| Superficie de tarjetas | `--surface` | `rgba(255, 255, 255, 0.96)` |
+| Superficie de tarjetas | `--surface` | `#ffffff` |
 | Superficie elevada | `--bg-elevated` | `#ffffff` |
 | Superficie sólida | `--surface-strong` | `#ffffff` |
-| Fondo interior | `--bg-inset` | `#f8fafc` |
-| Escenario (inicio) | `--stage-bg-1` | `#e2e8f0` |
-| Escenario (fin) | `--stage-bg-2` | `#cbd5e1` |
+| Fondo interior | `--bg-inset` | `#edf4fa` |
+| Escenario (inicio) | `--stage-bg-1` | `#dbeafe` |
+| Escenario (fin) | `--stage-bg-2` | `#bfdbfe` |
 | Borde | `--border` | `rgba(15, 23, 42, 0.11)` |
-| Borde de acento | `--border-strong` | `rgba(2, 132, 199, 0.45)` |
+| Borde de acento | `--border-strong` | `rgba(2, 132, 199, 0.5)` |
 | Texto principal | `--text` | `#0f172a` |
 | Texto secundario | `--text-muted` | `#475569` |
 | Acento cian | `--accent` | `#0284c7` |
@@ -52,7 +52,11 @@ Los valores están tomados directamente de las variables de `styles.css`, por lo
 | Púrpura | `--purple` | `#7e22ce` |
 | Verde | `--green` | `#16a34a` |
 | Ámbar | `--amber` | `#d97706` |
-| Sombra | `--shadow` | `rgba(15, 23, 42, 0.06)` |
+| Sombra | `--shadow` | `0 1px 2px rgba(15, 23, 42, 0.04), 0 16px 34px -24px rgba(15, 23, 42, 0.28)` |
+
+### Tarjetas en modo claro
+
+Las tarjetas usan fondo blanco con borde `rgba(2, 132, 199, 0.14)`, una sombra azulada suave y encabezados con degradado de `#f4faff` a `#e9f5ff` para separarse del fondo `#e9f1f8`. Las filas de tecnologías usan `#f4f8fc` y las etiquetas usan `#e7f3fd` con texto `#075985`.
 
 ## Colores de marca
 
