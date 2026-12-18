@@ -19,15 +19,15 @@
       "about.p1":
         "Soy <strong>Angel Garcia</strong>, desarrollador enfocado en construir y poner en marcha productos reales de principio a fin: desde la arquitectura de datos y el backend hasta la interfaz que utiliza el usuario final. Me dedico a crear <strong>ecosistemas conectados</strong> donde aplicaciones móviles, programas de escritorio y portales web trabajan en conjunto.",
       "about.p2":
-        "En el desarrollo combino <strong>HTML5, CSS3, JavaScript, TypeScript y Vue.js</strong> con servicios escritos en <strong>Rust</strong>, almacenamiento transaccional en <strong>PostgreSQL</strong>, gestión de caché y sesiones rápidas con <strong>Redis</strong>, y monitoreo de errores en producción mediante <strong>Sentry</strong>.",
+        "En todos mis proyectos trabajo con control de versiones en <strong>Git</strong> y flujos automatizados de <strong>CI/CD</strong>, combinando <strong>HTML5, CSS3, JavaScript, TypeScript y Vue.js</strong> con backends en <strong>Rust</strong>, bases de datos <strong>PostgreSQL</strong>, caché en <strong>Redis</strong> y monitoreo en tiempo real con <strong>Sentry</strong>.",
       "about.p3":
         "Complemento el desarrollo de software con administración de <strong>servidores VPS</strong> y conocimientos en <strong>Cisco CCNA (Módulos 1 y 2)</strong>, además de trabajar actualmente en la <strong>migración del sistema ERP SIGESP</strong> hacia una arquitectura moderna.",
       "about.h1Title": "Aplicaciones Web y de Escritorio",
       "about.h1Desc":
         "Diseño e integración sincronizada de billeteras móviles, software de escritorio administrativo y portales web.",
-      "about.h2Title": "Datos, Caché & Monitoreo",
+      "about.h2Title": "Datos, CI/CD & Monitoreo",
       "about.h2Desc":
-        "Arquitecturas respaldadas por PostgreSQL, baja latencia con Redis y observabilidad continua con Sentry.",
+        "Despliegue continuo con Git y CI/CD, persistencia en PostgreSQL, caché con Redis y trazabilidad en Sentry.",
       "about.h3Title": "VPS & Redes CCNA",
       "about.h3Desc":
         "Despliegue autónomo en Linux VPS, dominios, SSL y fundamentos de routing y switching (CCNA 1 y 2).",
@@ -35,7 +35,7 @@
       "stack.kicker": "Habilidades técnicas",
       "stack.title": "Tecnologías y Herramientas",
       "stack.subtitle":
-        "Herramientas organizadas por área: interfaces web, backend y bases de datos, observabilidad en producción e infraestructura de red.",
+        "Herramientas organizadas por área: interfaces web, backend y bases de datos, automatización CI/CD y monitoreo, e infraestructura de red.",
       "stack.feTitle": "Interfaces & Web",
       "stack.vueRole": "Framework reactivo",
       "stack.tsRole": "Superset tipado",
@@ -50,12 +50,13 @@
       "stack.syncName": "APIs REST & Sync",
       "stack.syncRole": "Web, Móvil y Escritorio",
 
-      "stack.obsBadge": "Monitoreo & Calidad",
-      "stack.obsTitle": "Observabilidad & Arquitectura",
+      "stack.obsBadge": "CI/CD & Monitoreo",
+      "stack.obsTitle": "Flujo Git, Deploy & Sentry",
+      "stack.gitRole": "Control de versiones en todo",
+      "stack.cicdRole": "Integración y despliegue continuo",
       "stack.sentryRole": "Monitoreo de errores & trazas",
       "stack.migName": "Migración Legacy",
       "stack.migRole": "Reingeniería de sistemas ERP",
-      "stack.gitRole": "Control de versiones & CI/CD",
 
       "stack.infBadge": "Infraestructura",
       "stack.infTitle": "VPS & Redes",
@@ -71,15 +72,21 @@
       "proj.kicker": "Proyectos & Software",
       "proj.title": "Aplicaciones y Sitios Web",
       "proj.subtitle":
-        "Cada proyecto muestra su ícono, vista de interfaz ampliable con un clic y una breve descripción de su propósito.",
+        "Cada proyecto se presenta en su dispositivo correspondiente (monitor de PC, navegador web o teléfono móvil). Haz clic en \"Ver interfaz\" para abrir la imagen o explorar la mini web interactiva.",
       "proj.live": "En producción",
       "proj.wip": "En progreso",
       "proj.viewUi": "Ver interfaz",
-      "proj.activeDev": "Desarrollo activo",
+      "proj.viewMiniWeb": "Ver mini web",
+      "proj.activeDev": "Activo",
       "proj.junrecaTag": "Ecosistema Sincronizado: 3 Apps + Web",
       "proj.junrecaTitle": "Ecosistema Junreca",
       "proj.junrecaDesc":
-        "Plataforma integral compuesta por tres aplicaciones conectadas trabajando en conjunto (billetera de usuario, billetera móvil de operador y sistema de escritorio para administración) más su portal web oficial.",
+        "Suite conectada donde la billetera de usuario, la app móvil de operador, la consola de escritorio y el portal web operan sincronizados bajo flujo Git y CI/CD.",
+      "proj.otherKicker": "Aplicaciones Web & ERP",
+      "proj.otherTitle": "Otros Proyectos y Sistemas",
+
+      "device.mobile": "Teléfono",
+      "device.pc": "Monitor PC",
 
       "app.billeteraPlatform": "App Móvil Cliente",
       "app.billeteraTitle": "App Billetera",
@@ -101,14 +108,17 @@
       "app.dolarDesc":
         "Aplicación web para consultar tasas oficiales (BCV), USDT y otras monedas en tiempo real, con conversión rápida e interfaz oscura ligera.",
 
-      "app.flavorsTag": "Sitio Comercial",
       "app.flavorsTitle": "Batidos Flavors (batidosflavors.shop)",
       "app.flavorsDesc":
-        "Sitio web comercial para marca de batidos artesanales y repostería, con menú digital por categorías, galería interactiva, pedidos directos y despliegue continuo.",
+        "Sitio web comercial para marca de batidos artesanales y repostería, con menú digital por categorías, galería interactiva, pedidos directos y despliegue CI/CD.",
 
       "app.sigespTitle": "Migración de SIGESP",
       "app.sigespDesc":
         "Modernización del sistema ERP administrativo SIGESP hacia Rust, Vue.js, PostgreSQL y Redis, conservando su operación 1:1 con mayor rendimiento y seguridad.",
+
+      "modal.liveTab": "Mini Web",
+      "modal.imgTab": "Captura",
+      "modal.openSite": "Abrir web",
 
       "contact.kicker": "Contacto directo",
       "contact.title": "¿Hablamos sobre tu próximo proyecto?",
@@ -138,15 +148,15 @@
       "about.p1":
         "I am <strong>Angel Garcia</strong>, a developer focused on building and shipping real products end to end: from data architecture and backend services to the interface used by end customers. I build <strong>connected ecosystems</strong> where mobile apps, desktop software, and web portals operate together.",
       "about.p2":
-        "In development I pair <strong>HTML5, CSS3, JavaScript, TypeScript, and Vue.js</strong> with backend services written in <strong>Rust</strong>, transactional storage in <strong>PostgreSQL</strong>, fast caching and session management with <strong>Redis</strong>, and production error tracking powered by <strong>Sentry</strong>.",
+        "Across every project I work with <strong>Git</strong> version control and automated <strong>CI/CD</strong> pipelines, pairing <strong>HTML5, CSS3, JavaScript, TypeScript, and Vue.js</strong> with <strong>Rust</strong> backends, <strong>PostgreSQL</strong> databases, <strong>Redis</strong> caching, and real-time monitoring via <strong>Sentry</strong>.",
       "about.p3":
         "I complement software development with <strong>VPS server administration</strong> and training in <strong>Cisco CCNA (Modules 1 & 2)</strong>, while currently working on the <strong>migration of the SIGESP ERP system</strong> to a modern architecture.",
       "about.h1Title": "Web & Desktop Applications",
       "about.h1Desc":
         "Design and synchronized integration across mobile wallets, desktop administration software, and web portals.",
-      "about.h2Title": "Data, Cache & Monitoring",
+      "about.h2Title": "Data, CI/CD & Monitoring",
       "about.h2Desc":
-        "Architectures powered by PostgreSQL, low-latency Redis caching, and continuous observability via Sentry.",
+        "Continuous delivery with Git and CI/CD, PostgreSQL persistence, Redis caching, and Sentry error tracing.",
       "about.h3Title": "VPS & CCNA Networking",
       "about.h3Desc":
         "Self-managed Linux VPS deployments, domains, SSL, and routing & switching fundamentals (CCNA 1 & 2).",
@@ -154,7 +164,7 @@
       "stack.kicker": "Technical skills",
       "stack.title": "Technologies & Tools",
       "stack.subtitle":
-        "Tools organized by domain: web interfaces, backend & databases, production observability, and network infrastructure.",
+        "Tools organized by domain: web interfaces, backend & databases, CI/CD automation & monitoring, and network infrastructure.",
       "stack.feTitle": "Interfaces & Web",
       "stack.vueRole": "Reactive framework",
       "stack.tsRole": "Typed superset",
@@ -169,12 +179,13 @@
       "stack.syncName": "REST APIs & Sync",
       "stack.syncRole": "Web, Mobile & Desktop",
 
-      "stack.obsBadge": "Monitoring & Quality",
-      "stack.obsTitle": "Observability & Architecture",
+      "stack.obsBadge": "CI/CD & Monitoring",
+      "stack.obsTitle": "Git Workflow, Deploy & Sentry",
+      "stack.gitRole": "Version control everywhere",
+      "stack.cicdRole": "Continuous integration & deploy",
       "stack.sentryRole": "Error tracking & tracing",
       "stack.migName": "Legacy Migration",
       "stack.migRole": "ERP system re-engineering",
-      "stack.gitRole": "Version control & CI/CD",
 
       "stack.infBadge": "Infrastructure",
       "stack.infTitle": "VPS & Networking",
@@ -190,15 +201,21 @@
       "proj.kicker": "Projects & Software",
       "proj.title": "Applications & Websites",
       "proj.subtitle":
-        "Each project displays its app icon, a click-to-expand interface preview, and a concise description of its purpose.",
+        "Each project is showcased inside its target device (PC monitor, web browser, or smartphone). Click \"View UI\" to inspect the screen or explore the live interactive mini-web.",
       "proj.live": "In production",
       "proj.wip": "In progress",
       "proj.viewUi": "View UI",
-      "proj.activeDev": "Active development",
+      "proj.viewMiniWeb": "View mini web",
+      "proj.activeDev": "Active",
       "proj.junrecaTag": "Synchronized Ecosystem: 3 Apps + Web",
       "proj.junrecaTitle": "Junreca Ecosystem",
       "proj.junrecaDesc":
-        "End-to-end platform powered by three connected applications working in unison (user wallet app, mobile operator wallet app, and desktop admin suite) plus its official website.",
+        "Connected suite where the user wallet, operator mobile app, desktop management console, and web portal operate in sync under Git & CI/CD.",
+      "proj.otherKicker": "Web Apps & ERP",
+      "proj.otherTitle": "Other Projects & Systems",
+
+      "device.mobile": "Phone",
+      "device.pc": "PC Monitor",
 
       "app.billeteraPlatform": "Client Mobile App",
       "app.billeteraTitle": "Wallet App (Billetera)",
@@ -220,14 +237,17 @@
       "app.dolarDesc":
         "Web application to check official BCV, USDT, and multi-currency rates in real time, featuring fast conversion and a lightweight dark UI.",
 
-      "app.flavorsTag": "Commercial Site",
       "app.flavorsTitle": "Batidos Flavors (batidosflavors.shop)",
       "app.flavorsDesc":
-        "Commercial website for an artisanal smoothies and bakery brand, featuring a categorized digital menu, interactive gallery, direct ordering, and continuous deployment.",
+        "Commercial website for an artisanal smoothies and bakery brand, featuring a categorized digital menu, interactive gallery, direct ordering, and CI/CD deployment.",
 
       "app.sigespTitle": "SIGESP ERP Migration",
       "app.sigespDesc":
         "Modernization of the legacy SIGESP administrative ERP system into Rust, Vue.js, PostgreSQL, and Redis, preserving its 1:1 workflow with superior speed and safety.",
+
+      "modal.liveTab": "Mini Web",
+      "modal.imgTab": "Screenshot",
+      "modal.openSite": "Open site",
 
       "contact.kicker": "Direct contact",
       "contact.title": "Let's talk about your next project",
@@ -256,8 +276,18 @@
   const lightboxTitle = document.getElementById("lightboxTitle");
   const lightboxDesc = document.getElementById("lightboxDesc");
 
+  const viewModeTabs = document.getElementById("viewModeTabs");
+  const tabLiveWeb = document.getElementById("tabLiveWeb");
+  const tabStaticImg = document.getElementById("tabStaticImg");
+  const lightboxExternalLink = document.getElementById("lightboxExternalLink");
+  const miniwebShell = document.getElementById("miniwebShell");
+  const miniwebUrlLabel = document.getElementById("miniwebUrlLabel");
+  const miniwebFrame = document.getElementById("miniwebFrame");
+  const screenshotShell = document.getElementById("screenshotShell");
+
   let currentLang = localStorage.getItem("portfolio-lang") === "en" ? "en" : "es";
   let activeLightboxKeys = null;
+  let activeLiveUrl = "";
 
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
@@ -356,7 +386,36 @@
     });
   }
 
-  // Lightbox Modal
+  // Alternar entre Mini Web en vivo y Captura dentro del Modal
+  function setModalMode(mode) {
+    if (!miniwebShell || !screenshotShell) return;
+
+    const showLive = mode === "live" && Boolean(activeLiveUrl);
+
+    if (showLive) {
+      miniwebShell.hidden = false;
+      screenshotShell.hidden = true;
+      if (miniwebFrame && miniwebFrame.getAttribute("src") !== activeLiveUrl) {
+        miniwebFrame.setAttribute("src", activeLiveUrl);
+      }
+    } else {
+      miniwebShell.hidden = true;
+      screenshotShell.hidden = false;
+    }
+
+    if (tabLiveWeb) tabLiveWeb.classList.toggle("is-active", showLive);
+    if (tabStaticImg) tabStaticImg.classList.toggle("is-active", !showLive);
+  }
+
+  if (tabLiveWeb) {
+    tabLiveWeb.addEventListener("click", () => setModalMode("live"));
+  }
+
+  if (tabStaticImg) {
+    tabStaticImg.addEventListener("click", () => setModalMode("image"));
+  }
+
+  // Abrir Modal Lightbox / Mini-Web
   function openLightbox(triggerBtn) {
     if (!lightbox || !lightboxImg || !lightboxTitle || !lightboxDesc || !lightboxIcon) return;
 
@@ -366,9 +425,12 @@
 
     const titleKey = triggerBtn.getAttribute("data-title-key") || "";
     const descKey = triggerBtn.getAttribute("data-desc-key") || "";
+    const liveUrl = triggerBtn.getAttribute("data-live-url") || "";
+    const deviceType = triggerBtn.getAttribute("data-device") || "";
     const dict = translations[currentLang] || translations.es;
 
     activeLightboxKeys = { titleKey, descKey };
+    activeLiveUrl = liveUrl;
 
     const imgSrc = previewImg ? previewImg.currentSrc || previewImg.getAttribute("src") : "";
     const iconSrc = iconImg ? iconImg.currentSrc || iconImg.getAttribute("src") : "";
@@ -381,6 +443,26 @@
     lightboxTitle.textContent = titleText;
     lightboxDesc.textContent = dict[descKey] || "";
 
+    if (liveUrl) {
+      if (viewModeTabs) viewModeTabs.hidden = false;
+      if (lightboxExternalLink) {
+        lightboxExternalLink.hidden = false;
+        lightboxExternalLink.setAttribute("href", liveUrl);
+      }
+      if (miniwebUrlLabel) {
+        miniwebUrlLabel.textContent = liveUrl.replace(/^https?:\/\//, "");
+      }
+      if (miniwebShell) {
+        miniwebShell.classList.toggle("is-mobile-web", deviceType === "web-mobile");
+      }
+      setModalMode("live");
+    } else {
+      if (viewModeTabs) viewModeTabs.hidden = true;
+      if (lightboxExternalLink) lightboxExternalLink.hidden = true;
+      if (miniwebFrame) miniwebFrame.setAttribute("src", "about:blank");
+      setModalMode("image");
+    }
+
     lightbox.classList.add("is-open");
     lightbox.setAttribute("aria-hidden", "false");
     document.body.classList.add("modal-open");
@@ -392,7 +474,9 @@
     lightbox.classList.remove("is-open");
     lightbox.setAttribute("aria-hidden", "true");
     document.body.classList.remove("modal-open");
+    if (miniwebFrame) miniwebFrame.setAttribute("src", "about:blank");
     activeLightboxKeys = null;
+    activeLiveUrl = "";
   }
 
   document.querySelectorAll('[data-lightbox="true"]').forEach((btn) => {
