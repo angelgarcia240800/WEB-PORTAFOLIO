@@ -483,33 +483,34 @@
           </p>
         </div>
 
-        <!-- Grupo 1: Ecosistema Junreca -->
-        <div class="project-group-bar reveal">
-          <div class="project-group-info">
-            <div class="project-badges">
-              <span class="status-tag status-live">
-                <svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"></circle></svg>
-                <span data-i18n="proj.live">En producción</span>
-              </span>
-              <span class="tag-mono" data-i18n="proj.junrecaTag">Ecosistema Sincronizado: 3 Apps + Web</span>
+        <!-- Grupo 1: Ecosistema Junreca encerrado en una gran tarjeta contenedora (2 y 2) -->
+        <div class="card ecosystem-wrapper reveal">
+          <div class="ecosystem-header">
+            <div class="project-group-info">
+              <div class="project-badges">
+                <span class="status-tag status-live">
+                  <svg viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="currentColor"></circle></svg>
+                  <span data-i18n="proj.live">En producción</span>
+                </span>
+                <span class="tag-mono" data-i18n="proj.junrecaTag">Ecosistema Sincronizado: 3 Apps + Web</span>
+              </div>
+              <h3 class="group-heading" data-i18n="proj.junrecaTitle">Ecosistema Junreca</h3>
+              <p class="group-sub" data-i18n="proj.junrecaDesc">
+                Suite conectada donde la billetera de usuario, la app móvil de operador, la consola de escritorio y el portal web operan sincronizados como un solo sistema bajo flujo Git y CI/CD.
+              </p>
             </div>
-            <h3 class="group-heading" data-i18n="proj.junrecaTitle">Ecosistema Junreca</h3>
-            <p class="group-sub" data-i18n="proj.junrecaDesc">
-              Suite conectada donde la billetera de usuario, la app móvil de operador, la consola de escritorio y el portal web operan sincronizados bajo flujo Git y CI/CD.
-            </p>
+            <a href="https://junreca.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <span>junreca.com</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+            </a>
           </div>
-          <a href="https://junreca.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-            <span>junreca.com</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-          </a>
-        </div>
 
-        <!-- Grid Uniforme (Mismo tamaño exacto para todas las tarjetas) -->
-        <div class="uniform-projects-grid">
+          <!-- Grid 2x2 dentro de la gran tarjeta de Junreca -->
+          <div class="junreca-grid-2x2">
           <!-- 1. App Billetera (Movil) -->
           <article class="card project-card-uniform reveal">
             <div class="app-card-header">
@@ -794,6 +795,7 @@
               </a>
             </div>
           </article>
+          </div>
         </div>
 
         <!-- Grupo 2: Otros Proyectos, Sitios Web y Sistemas -->

@@ -679,6 +679,39 @@ img {
    PROYECTOS: TARJETAS 100% UNIFORMES + MOCKUPS DE DISPOSITIVO (PC/WEB/MOVIL)
    ========================================================================== */
 
+/* Gran tarjeta contenedora del Ecosistema Junreca (reconociendo que las 4 partes son 1 solo sistema) */
+.ecosystem-wrapper {
+  padding: 1.85rem;
+  border-radius: 22px;
+  border: 1px solid color-mix(in srgb, var(--accent) 26%, var(--border));
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--accent) 5%, var(--surface)) 0%,
+    var(--surface) 100%
+  );
+}
+
+.ecosystem-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.junreca-grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 1.25rem;
+}
+
+.junreca-grid-2x2 .project-card-uniform {
+  background: var(--bg-inset);
+}
+
 .project-group-bar {
   display: flex;
   align-items: flex-end;
@@ -690,7 +723,7 @@ img {
 }
 
 .project-group-bar.group-spacer {
-  margin-top: 3rem;
+  margin-top: 2.6rem;
 }
 
 .group-heading {
@@ -1501,9 +1534,14 @@ img {
     grid-template-columns: 1fr;
   }
 
-  .project-group-bar {
+  .project-group-bar,
+  .ecosystem-header {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .junreca-grid-2x2 {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1548,6 +1586,7 @@ img {
   }
 
   .hero-card,
+  .ecosystem-wrapper,
   .about-main,
   .contact-card {
     padding: 1.35rem;
